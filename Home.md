@@ -7,4 +7,6 @@ Infection Monkey is a free and open-source tool used to simulate attacks and bre
 ## [Pysa/Mespinoza Ransomware Group](https://www.cisa.gov/sites/default/files/publications/PYSA%20Flash.pdf)
 Pysa/Mespinoza is a ransomware group that gains unauthorized access to victim networks and encrypts their data using the Pysa/Mespinoza malware. This group often gains access to the network by using phishing emails or by compromising RDP credentials. Once the group has gained access, they use open source tools to do an in-depth scan of the network for open ports and IPs. Some of the software they use includes, Mimikatz, PowerShell Empire, and Koadic. Before the ransomware is deployed, they get rid of or deactivate the antivirus that is installed. The ransomware group then moves forward and extracts as much personal information as they can before encrypting all of the data of the compromised machines. The data that is exfiltrated is used to blackmail the users and influence them to pay the ransom. 
 
+Additional source on Pysa/Mespinoza as suggested by Duane: [MESPINOZA/PYSA RANSOMWARE](https://www.cert.ssi.gouv.fr/uploads/CERTFR-2020-CTI-003.pdf)
+
 

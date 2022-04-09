@@ -12,10 +12,10 @@ Additional source on Pysa/Mespinoza as suggested by Duane: [MESPINOZA/PYSA RANSO
 This lab consists of a virtual router (CentOS), a DC (Windows Server), a workstation (Windows 10), and a "monkey island machine" (Kali or Ubuntu).
 ### Set up our Infection Monkey on our Ubuntu Server
 1. Download infection monkey on the server
-2. Make the AppImage package executable:
+2. Make the Infection Monkey AppImage executable:
 `chmod u+x InfectionMonkey-v1.13.0.AppImage`
-3. Start Monkey Island by running the Infection Monkey AppImage package:
+3. Start Monkey Island:
 `./InfectionMonkey-v1.13.0.AppImage`
-4. Access the Monkey Island web UI by pointing your browser at https://localhost:5000
+4. Access the Monkey Island web UI by opening `https://localhost:5000` with your browser.
 
 

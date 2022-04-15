@@ -9,7 +9,7 @@ Pysa/Mespinoza is a ransomware group that gains unauthorized access to victim ne
 
 Additional source on Pysa/Mespinoza as suggested by Duane: [MESPINOZA/PYSA RANSOMWARE](https://www.cert.ssi.gouv.fr/uploads/CERTFR-2020-CTI-003.pdf)
 ## How to set up our lab environment
-This lab consists of a virtual router (CentOS), a DC (Windows Server), a workstation (Windows 10), and a "monkey island machine" (Kali or Ubuntu).
+This lab consists of a virtual router (pfSense), a DC (Windows Server), a workstation (Windows 10), and a "monkey island machine" (XUbuntu).
 ### Set up our Infection Monkey on our Ubuntu Server
 1. Download infection monkey on the server
 2. Make the Infection Monkey AppImage executable:

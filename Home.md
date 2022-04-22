@@ -16,6 +16,11 @@ This lab consists of a virtual router (pfSense), a DC (Windows Server), a workst
 `chmod u+x InfectionMonkey-v1.13.0.AppImage`
 3. Start Monkey Island:
 `./InfectionMonkey-v1.13.0.AppImage`
+### Set up our workstations
+1. Infection monkey's ransomware will not encrypt your files without you specifying a folder. 
+### Configure Infection Monkey
 4. Access the Monkey Island web UI by opening `https://localhost:5000` with your browser.
+5. On the "Choose Scenario Screen" we will be creating a custom configuration.
+
 
 
